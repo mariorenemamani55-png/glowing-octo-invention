@@ -1,4 +1,4 @@
-# ZAPATOSCRAK —
+# ZAPATOSCRAK 
 
 Proyecto desarrollado con fines académicos para el centro educativo, enfocado en la implementación de una aplicación web con **PHP** y **XAMPP**, respaldada por una base de datos relacional (`database/zapatoscrak.sql`) y documentación técnica[span_0](start_span)[span_0](end_span).
 
@@ -86,7 +86,6 @@ ZAPATOSCRAK/
  * DOCUMENTACION/Informe_ZAPATOSCRAK.md: Informe académico del sistema
  * DOCUMENTACION/Modelo_datos.md: Detalle del modelo de datos del proyecto
  * MANUAL_XAMPP.md: Manual de instalación y ejecución en XAMPP
-🏫 Nota Académica
-Este proyecto fue realizado como trabajo práctico para el centro educativo con fines de aprendizaje y demostración técnica.
+
 
  

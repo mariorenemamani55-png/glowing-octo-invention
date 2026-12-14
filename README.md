@@ -1,4 +1,4 @@
-# ZAPATOSCRAK — Sistema Web de Ventas, Compras e Inventario (Proyecto Académico)
+# ZAPATOSCRAK —
 
 Proyecto desarrollado con fines académicos para el centro educativo, enfocado en la implementación de una aplicación web con **PHP** y **XAMPP**, respaldada por una base de datos relacional (`database/zapatoscrak.sql`) y documentación técnica[span_0](start_span)[span_0](end_span).
 
